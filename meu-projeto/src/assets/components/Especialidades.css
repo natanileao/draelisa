@@ -1,0 +1,272 @@
+
+/* ==============================
+   SEÇÃO ESPECIALIDADES
+============================== */
+
+.especialidades {
+  width: 100%;
+  padding: 45px 40px;
+  background-color: #F8EEE9;
+}
+
+.especialidades-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: stretch;
+}
+
+/* ==============================
+   CARD ESPECIALIDADE
+============================== */
+
+.especialidade-item {
+  min-height: 250px;
+  padding: 20px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  text-align: center;
+  position: relative;
+}
+
+/* Divisórias */
+
+.especialidade-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+
+  right: 0;
+  top: 10%;
+  height: 80%;
+  width: 1px;
+
+  background-color: #DCCBC5;
+}
+
+/* ==============================
+   ÍCONES
+============================== */
+
+.especialidade-icon {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+/* ==============================
+   TÍTULOS
+============================== */
+
+.especialidade-item h3 {
+  width: 100%;
+  min-height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+  font-weight: 500;
+  color: #542B28;
+
+  margin: 0 0 15px;
+}
+
+/* ==============================
+   DESCRIÇÃO EXPANSÍVEL
+============================== */
+
+.especialidade-conteudo {
+  display: grid;
+  grid-template-rows: 0fr;
+
+  width: 100%;
+  opacity: 0;
+
+  transition:
+    grid-template-rows 0.4s ease,
+    opacity 0.3s ease;
+}
+
+.especialidade-conteudo p {
+  overflow: hidden;
+
+  max-width: 290px;
+  margin: 0 auto;
+
+  font-size: 16px;
+  line-height: 1.7;
+  color: #684541;
+}
+
+.especialidade-conteudo.aberta {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.especialidade-conteudo.aberta p {
+  margin-bottom: 20px;
+}
+
+/* ==============================
+   BOTÃO SAIBA MAIS
+============================== */
+
+.especialidade-saiba-mais {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 5px;
+  padding: 5px 0;
+
+  border: none;
+  outline: none;
+  background: transparent;
+
+  color: #702F30;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: transform 0.3s ease;
+}
+
+.especialidade-saiba-mais:hover {
+  transform: translateY(-2px);
+}
+
+.especialidade-saiba-mais img {
+  width: 23px;
+  height: 23px;
+
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+}
+
+/* Ícone quando aberto */
+
+.especialidade-saiba-mais img.icone-aberto {
+  transform: rotate(45deg);
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 900px) {
+
+  .especialidades {
+    padding: 35px 20px;
+  }
+
+  .especialidades-container {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 35px;
+  }
+
+  .especialidade-item {
+    padding: 20px 15px;
+  }
+
+  .especialidade-item:nth-child(2)::after {
+    display: none;
+  }
+
+  .especialidade-icon {
+    width: 85px;
+    height: 80px;
+  }
+
+  .especialidade-item h3 {
+    font-size: 21px;
+  }
+
+}
+
+/* ==============================
+   CELULAR
+============================== */
+
+@media (max-width: 600px) {
+
+  .especialidades {
+    padding: 35px 15px;
+  }
+
+  .especialidades-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 0;
+  }
+
+  .especialidade-item {
+    min-height: 190px;
+    padding: 15px 10px;
+  }
+
+  .especialidade-item:nth-child(2n)::after {
+    display: none;
+  }
+
+  .especialidade-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+  }
+
+  .especialidade-item h3 {
+    font-size: 17px;
+    min-height: 55px;
+    margin-bottom: 10px;
+  }
+
+  .especialidade-conteudo p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .especialidade-saiba-mais {
+    font-size: 15px;
+  }
+
+  .especialidade-saiba-mais img {
+    width: 19px;
+    height: 19px;
+  }
+
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
+
+  .especialidades-container {
+    grid-template-columns: 1fr;
+  }
+
+  .especialidade-item::after {
+    display: none;
+  }
+
+  .especialidade-item {
+    border-bottom: 1px solid #DCCBC5;
+    padding: 20px 15px;
+  }
+
+  .especialidade-item:last-child {
+    border-bottom: none;
+  }
+
+}

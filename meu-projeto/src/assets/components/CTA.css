@@ -1,0 +1,166 @@
+
+.cta {
+display: flex;
+align-items: center;
+justify-content: center;
+  position: relative;
+  width: 100%;
+  padding: 60px 40px;
+  background: linear-gradient(
+    110deg,
+    #A95659 0%,
+    #8F4144 100%
+  );
+  overflow: hidden;
+}
+
+/* CONTAINER PRINCIPAL */
+.cta-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* TÍTULO */
+.cta-title h2 {
+  color: #FFF5EF;
+  font-family: inherit;
+  font-size: 38px;
+  font-weight: 400;
+  white-space: nowrap;
+  margin-top: 40px;
+}
+
+/* DIVISÓRIA */
+.cta-divider {
+  width: 2px;
+  height: 100px;
+  background-color: rgba(255, 245, 239, 0.35);
+  flex-shrink: 0;
+    margin-top: 40px;
+}
+
+/* DESCRIÇÃO */
+.cta-description p {
+  color: #FFF5EF;
+  font-size: 25px;
+  line-height: 1.5;
+  margin-top: 40px;
+}
+
+/* BOTÃO */
+.cta-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-width: 325px;
+  padding: 20px 35px;
+    margin-top: 40px;
+  background-color: #FFF0E9;
+  color: #632A27;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 27px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* ÍCONE DO CALENDÁRIO */
+.cta-button img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+
+  /* Transforma o ícone branco em bordô */
+  filter: brightness(0) saturate(100%)
+    invert(16%) sepia(24%) saturate(1600%)
+    hue-rotate(320deg) brightness(85%);
+}
+
+/* EFEITO HOVER */
+.cta-button:hover {
+  background-color: #FFFFFF;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(60, 20, 20, 0.15);
+}
+.cta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -5%;
+  width: 110%;
+  height: 65px;
+
+  background-color: #F8EEE9;
+
+  border-radius: 0 0 50% 50% / 0 0 95% 75%;
+
+  z-index: 1;
+}
+/* RESPONSIVIDADE */
+@media (max-width: 1100px) {
+  .cta-container {
+    gap: 25px;
+  }
+
+  .cta-title h2 {
+    font-size: 32px;
+  }
+
+  .cta-description p {
+    font-size: 19px;
+  }
+
+  .cta-button {
+    min-width: 280px;
+    font-size: 21px;
+    padding: 18px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta {
+    padding: 45px 25px;
+  }
+
+  .cta-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .cta-title h2 {
+    font-size: 30px;
+    white-space: normal;
+  }
+
+  .cta-divider {
+    width: 80px;
+    height: 2px;
+  }
+
+  .cta-description p {
+    font-size: 17px;
+  }
+
+  .cta-button {
+    width: 100%;
+    min-width: unset;
+    max-width: 350px;
+    font-size: 19px;
+    padding: 16px 22px;
+  }
+
+  .cta-button img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
