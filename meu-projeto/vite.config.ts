@@ -11,4 +11,3 @@ export default defineConfig({
   },
   plugins: [react(), tailwindcss()],
 })
-npm run build
