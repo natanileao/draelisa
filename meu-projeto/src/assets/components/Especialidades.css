@@ -254,7 +254,7 @@
 
   .especialidades-container {
     grid-template-columns: 1fr;
-  }
+  
 
   .especialidade-item::after {
     display: none;
@@ -269,4 +269,5 @@
     border-bottom: none;
   }
 
+}
 }
