@@ -181,106 +181,143 @@
 @media (max-width: 700px) {
 
   .hero {
-    min-height: auto;
+     width: 100%;
+    min-height: 570px;
+    background-color: #FBE9DF;
+
+    background-size: auto 100%;
+  background-position: 65% center;
+
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    overflow: hidden;
   }
 
   .hero-container {
-    min-height: auto;
-    padding: 55px 7% 0;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 30px;
-  }
-
-  .hero-content {
     width: 100%;
-    max-width: 550px;
-    padding: 0;
+    min-height: 570px;
+
+    padding: 35px 18px;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    box-sizing: border-box;
   }
 
-  .hero-subtitle {
-    font-size: 13px;
-    letter-spacing: 4px;
-    margin-bottom: 20px;
+
+    .hero-content {
+    width: 62%;
+    max-width: 240px;
+
+    position: relative;
+    z-index: 2;
+
+    text-align: left;
+  }
+
+
+ .hero-subtitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    margin-bottom: 18px;
   }
 
   .hero-content h1 {
-    font-size: clamp(39px, 9vw, 53px);
+    font-size: clamp(28px, 7.5vw, 34px);
     line-height: 1.08;
+    font-weight: 500;
   }
 
-  .hero-divider {
-    margin: 25px auto;
-    width: 65px;
+    .hero-divider {
+    width: 48px;
+    height: 3px;
+    margin: 22px 0;
   }
 
   .hero-description {
-    font-size: 16px;
-    line-height: 1.6;
-    margin-bottom: 25px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 22px;
   }
 
   .desktop-break {
     display: none;
   }
 
-  .hero-button {
-    width: 100%;
-    max-width: 340px;
-    min-width: auto;
-    padding: 15px 20px;
-    font-size: 17px;
-    gap: 12px;
+.hero-button {
+  width: 100%;
+  max-width: 340px;
+  min-width: 0;
+
+  padding: 13px 16px;
+  margin: 30px auto 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+  
+
+ .hero-button img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
   }
 
-  .hero-button img {
-    width: 29px;
-    height: 29px;
+
+    .hero-decoration {
+    width: 130px;
+    height: 130px;
+    right: -85px;
+    bottom: 20px;
   }
 
-  .hero-image {
-    width: 100%;
-    max-width: 480px;
-    height: auto;
-    min-height: 300px;
-    align-items: flex-end;
-  }
-
-  .hero-image img {
-    width: 100%;
-    height: auto;
-    max-height: 430px;
-    object-fit: contain;
-    object-position: center bottom;
-  }
-
-  .hero-decoration {
-    width: 180px;
-    height: 180px;
-    right: -100px;
-    bottom: 30px;
-  }
 }
 
 /* CELULARES PEQUENOS */
 
 @media (max-width: 380px) {
 
+  .hero {
+    min-height: 530px;
+  }
+
   .hero-container {
-    padding: 40px 5% 0;
+    min-height: 530px;
+    padding: 28px 15px;
+  }
+
+  .hero-content {
+    width: 60%;
   }
 
   .hero-content h1 {
-    font-size: 36px;
+    font-size: 27px;
+  }
+
+  .hero-subtitle {
+    font-size: 9px;
+    letter-spacing: 1.5px;
   }
 
   .hero-description {
-    font-size: 15px;
+    font-size: 12px;
   }
 
   .hero-button {
-    font-size: 15px;
+    font-size: 11px;
+    padding: 11px 8px;
   }
 
 }
